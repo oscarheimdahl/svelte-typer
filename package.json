@@ -19,7 +19,10 @@
     "vite": "^7.2.4"
   },
   "dependencies": {
+    "@lucide/svelte": "^0.562.0",
     "@tailwindcss/vite": "^4.1.18",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.4.0",
     "tailwindcss": "^4.1.18"
   }
 }
