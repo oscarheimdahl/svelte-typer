@@ -1,1 +1,1 @@
-# Type fast with Svelte! ⌨️💨
+# Type fast with Svelte ⌨️💨
